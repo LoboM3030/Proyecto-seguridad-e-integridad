@@ -1,0 +1,825 @@
+4. Realizar el logging de la aplicación por cada una de las peticiones realizadas
+
+PS C:\Users\loboe\OneDrive\Escritorio\myproy> & C:/Users/loboe/AppData/Local/Programs/Python/Python313/python.exe c:/Users/loboe/OneDrive/Escritorio/myproy/flask-app/app.py
+ * Serving Flask app 'app'
+ * Debug mode: off
+2024-11-18 17:36:06,697 - INFO - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.68:5000
+2024-11-18 17:36:06,697 - INFO - Press CTRL+C to quit
+2024-11-18 17:36:11,509 - INFO - Request Method: GET
+2024-11-18 17:36:11,509 - INFO - Request URL: http://127.0.0.1:5000/
+2024-11-18 17:36:11,509 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+
+
+2024-11-18 17:36:11,516 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:11] "GET / HTTP/1.1" 200 -
+2024-11-18 17:36:11,524 - INFO - Request Method: GET
+2024-11-18 17:36:11,525 - INFO - Request Method: GET
+2024-11-18 17:36:11,525 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:36:11,525 - INFO - Request URL: http://127.0.0.1:5000/static/img/lobo_4.png
+2024-11-18 17:36:11,525 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+If-None-Match: "1731013972.6373496-3823-3163495301"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+
+
+2024-11-18 17:36:11,525 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+If-None-Match: "1729710005.6603897-505771-704781448"
+If-Modified-Since: Wed, 23 Oct 2024 19:00:05 GMT
+
+
+2024-11-18 17:36:11,553 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:11] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:36:11,553 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:11] "GET /static/img/lobo_4.png HTTP/1.1" 304 -
+2024-11-18 17:36:13,281 - INFO - Request Method: GET
+2024-11-18 17:36:13,281 - INFO - Request URL: http://127.0.0.1:5000/login
+2024-11-18 17:36:13,281 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+
+
+2024-11-18 17:36:13,283 - INFO - Iniciando sesión.
+2024-11-18 17:36:13,286 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:13] "GET /login HTTP/1.1" 200 -
+2024-11-18 17:36:13,295 - INFO - Request Method: GET
+2024-11-18 17:36:13,295 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:36:13,295 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+
+
+2024-11-18 17:36:13,297 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:13] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:36:21,449 - INFO - Request Method: POST
+2024-11-18 17:36:21,449 - INFO - Request URL: http://127.0.0.1:5000/login
+2024-11-18 17:36:21,449 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Content-Length: 65
+Cache-Control: max-age=0
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Origin: http://127.0.0.1:5000
+Content-Type: application/x-www-form-urlencoded
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzuiqw.btNFL62zu1v-28BgXNPw_0rP18w
+
+
+2024-11-18 17:36:21,451 - INFO - Request Body: b'email=estefania.lobo%40davinci.edu.ar&password=contrase%C3%B1a123'
+2024-11-18 17:36:21,451 - INFO - Iniciando sesión.
+Usuario encontrado: (2, 'estefania.lobo@davinci.edu.ar', 'scrypt:32768:8:1$5qBUpaU1NbaqZkoc$f3b78c740ce804de2c0d4041121689805ee488d1376422131ddb1a2a1e1de44ea0ae65232b06aee3fb6fdc6fc3673bdcb27864577ef57fcf9fcde42bbd532a08', 1)
+2024-11-18 17:36:21,516 - INFO - Intento de login con email: estefania.lobo@davinci.edu.ar
+Contraseña ingresada: contraseña123
+Contraseña almacenada en la base de datos: scrypt:32768:8:1$5qBUpaU1NbaqZkoc$f3b78c740ce804de2c0d4041121689805ee488d1376422131ddb1a2a1e1de44ea0ae65232b06aee3fb6fdc6fc3673bdcb27864577ef57fcf9fcde42bbd532a08
+2024-11-18 17:36:21,632 - INFO - Usuario estefania.lobo@davinci.edu.ar autenticado con éxito.
+2024-11-18 17:36:21,633 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:21] "POST /login HTTP/1.1" 302 -
+2024-11-18 17:36:21,636 - INFO - Request Method: GET
+2024-11-18 17:36:21,636 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto
+2024-11-18 17:36:21,636 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAURH_FaG2MrNe1suq239CGIN0HEbgWWHYphPx71Ra6GgbmDOehbrKmduemLm8PNRw9VDsRuTU1qtetYKkD8dC4lfdTa7HbwF_lqK2q6_M6dn7ndleXYz-5t0LqotghaPBMySRjkQGBIFjy6LJGCDFZz0Zmt6CbNbB4zBKjZ8nsLIOlLM5FHTwAaI_ghIw4AklxyYuJIYrm4EgTIEsIGGyw_dr7pDnP3fx2Nt7_bEyv_JHK-mPWDpa0lTStNdcXSp9lwzIxnVPa-26vK_9S86j-H8zzGwpqWzs.ZzulRQ.4aJgffzEiPs90oK1YcXZQaCh7Yk
+
+
+2024-11-18 17:36:21,648 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:21] "GET /buscarContacto HTTP/1.1" 200 -
+2024-11-18 17:36:21,659 - INFO - Request Method: GET
+2024-11-18 17:36:21,659 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:36:21,659 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:36:21,661 - INFO - 127.0.0.1 - - [18/Nov/2024 17:36:21] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:39:26,787 - INFO - Request Method: GET
+2024-11-18 17:39:26,787 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto?nombre=juan&apellido=&email=&telefono=
+2024-11-18 17:39:26,787 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:39:26,803 - INFO - 127.0.0.1 - - [18/Nov/2024 17:39:26] "GET /buscarContacto?nombre=juan&apellido=&email=&telefono= HTTP/1.1" 200 -
+2024-11-18 17:39:26,813 - INFO - Request Method: GET
+2024-11-18 17:39:26,813 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:39:26,814 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto?nombre=juan&apellido=&email=&telefono=
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:39:26,816 - INFO - 127.0.0.1 - - [18/Nov/2024 17:39:26] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:39:31,928 - INFO - Request Method: GET
+2024-11-18 17:39:31,929 - INFO - Request URL: http://127.0.0.1:5000/agendaContacto
+2024-11-18 17:39:31,929 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/buscarContacto?nombre=juan&apellido=&email=&telefono=
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:39:31,950 - INFO - 127.0.0.1 - - [18/Nov/2024 17:39:31] "GET /agendaContacto HTTP/1.1" 200 -
+2024-11-18 17:39:31,959 - INFO - Request Method: GET
+2024-11-18 17:39:31,960 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:39:31,960 - INFO - Request Method: GET
+2024-11-18 17:39:31,960 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:39:31,960 - INFO - Request URL: http://127.0.0.1:5000/static/script.js
+2024-11-18 17:39:31,961 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: script
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+If-None-Match: "1731013559.3546643-2219-2693274378"
+If-Modified-Since: Thu, 07 Nov 2024 21:05:59 GMT
+
+
+2024-11-18 17:39:31,962 - INFO - 127.0.0.1 - - [18/Nov/2024 17:39:31] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:39:31,963 - INFO - 127.0.0.1 - - [18/Nov/2024 17:39:31] "GET /static/script.js HTTP/1.1" 304 -
+2024-11-18 17:40:27,178 - INFO - Request Method: POST
+2024-11-18 17:40:27,178 - INFO - Request URL: http://127.0.0.1:5000/guardar_contacto
+2024-11-18 17:40:27,178 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Content-Length: 127
+Cache-Control: max-age=0
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Origin: http://127.0.0.1:5000
+Content-Type: application/x-www-form-urlencoded
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzulRQ.UXSeLO7YtrGHukDLndVn8ZznALU
+
+
+2024-11-18 17:40:27,179 - INFO - Request Body: b'nombre=Ralf&apellido=gorgori&email=ralf%40gmail.com&telefono=1234512321&fechaNacimiento=2000-06-26&ubicacion=CABA&tags=Familiar'
+2024-11-18 17:40:27,202 - INFO - Nuevo contacto guardado: Ralf gorgori (ralf@gmail.com)
+2024-11-18 17:40:27,203 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:27] "POST /guardar_contacto HTTP/1.1" 302 -
+2024-11-18 17:40:27,205 - INFO - Request Method: GET
+2024-11-18 17:40:27,205 - INFO - Request URL: http://127.0.0.1:5000/agendaContacto
+2024-11-18 17:40:27,205 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jttqwzAQRH_F6DkYWbeN_BToZ5QQVrurxuBYYMmlEPLvVVvo0zAwczhPdcsr1rtUNb8_1dB6qHoQSa3qpN7K1pBaGT4O3Bm5DPK1tFLxIVuTUV1f11Mn7FLvam77Ib0trGYljkCDF0aDxpIAAUOw7MklTRAiWi8mT-5MbtIg2VPKMXrJSZwVsJyyc1EHDwDaE7jMJjuGjPGcziaGmLUEx5qBJIdAwQbb0d6jljR199tRZf-zMb3KA5f1x6w2ybgtOK4llQvj57LRMgofI-59t5dVfl_TSf0TzOsbr1pcxg.ZzumOw.OUfXjwelIPTuDv8eZYeU_x5cCnM
+
+
+2024-11-18 17:40:27,221 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:27] "GET /agendaContacto HTTP/1.1" 200 -
+2024-11-18 17:40:27,229 - INFO - Request Method: GET
+2024-11-18 17:40:27,230 - INFO - Request Method: GET
+2024-11-18 17:40:27,230 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:40:27,230 - INFO - Request URL: http://127.0.0.1:5000/static/script.js
+2024-11-18 17:40:27,230 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumOw.igXfZgdNjt0ho-FCE7Y5Gu4e-Vo
+
+
+2024-11-18 17:40:27,230 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013559.3546643-2219-2693274378"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:05:59 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: script
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumOw.igXfZgdNjt0ho-FCE7Y5Gu4e-Vo
+
+
+2024-11-18 17:40:27,232 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:27] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:40:27,233 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:27] "GET /static/script.js HTTP/1.1" 304 -
+2024-11-18 17:40:35,233 - INFO - Request Method: GET
+2024-11-18 17:40:35,233 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto
+2024-11-18 17:40:35,234 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumOw.igXfZgdNjt0ho-FCE7Y5Gu4e-Vo
+
+
+2024-11-18 17:40:35,243 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:35] "GET /buscarContacto HTTP/1.1" 200 -
+2024-11-18 17:40:35,252 - INFO - Request Method: GET
+2024-11-18 17:40:35,252 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:40:35,253 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumQw.ydKLObEoXT3Q_plAjDmM2a9WRLA
+
+
+2024-11-18 17:40:35,254 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:35] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:40:40,953 - INFO - Request Method: GET
+2024-11-18 17:40:40,953 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto?nombre=Ralf&apellido=&email=&telefono=
+2024-11-18 17:40:40,953 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumQw.ydKLObEoXT3Q_plAjDmM2a9WRLA
+
+
+2024-11-18 17:40:40,969 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:40] "GET /buscarContacto?nombre=Ralf&apellido=&email=&telefono= HTTP/1.1" 200 -
+2024-11-18 17:40:40,981 - INFO - Request Method: GET
+2024-11-18 17:40:40,981 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:40:40,981 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto?nombre=Ralf&apellido=&email=&telefono=
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzumQw.ydKLObEoXT3Q_plAjDmM2a9WRLA
+
+
+2024-11-18 17:40:40,984 - INFO - 127.0.0.1 - - [18/Nov/2024 17:40:40] "GET /static/styles.css HTTP/1.1" 304 -
+
+
+
+
+
+PS C:\Users\loboe\OneDrive\Escritorio\myproy> & C:/Users/loboe/AppData/Local/Programs/Python/Python313/python.exe c:/Users/loboe/OneDrive/Escritorio/myproy/flask-app/app.py
+ * Serving Flask app 'app'
+ * Debug mode: off
+2024-11-18 17:57:08,243 - INFO - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.68:5000
+2024-11-18 17:57:08,243 - INFO - Press CTRL+C to quit
+2024-11-18 17:57:12,255 - INFO - Request Method: GET
+2024-11-18 17:57:12,256 - INFO - Request URL: http://127.0.0.1:5000/
+2024-11-18 17:57:12,256 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+
+
+2024-11-18 17:57:12,325 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:57:12,326 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:12] "GET / HTTP/1.1" 200 -
+2024-11-18 17:57:12,333 - INFO - Request Method: GET
+2024-11-18 17:57:12,334 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:57:12,334 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+If-None-Match: "1731013972.6373496-3823-3163495301"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+
+
+2024-11-18 17:57:12,336 - INFO - Request Method: GET
+2024-11-18 17:57:12,337 - INFO - Request URL: http://127.0.0.1:5000/static/img/lobo_4.png
+2024-11-18 17:57:12,337 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+If-None-Match: "1729710005.6603897-505771-704781448"
+If-Modified-Since: Wed, 23 Oct 2024 19:00:05 GMT
+
+
+2024-11-18 17:57:12,358 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:57:12,359 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:12] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:57:12,362 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:12,362 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:12] "GET /static/img/lobo_4.png HTTP/1.1" 304 -
+2024-11-18 17:57:13,684 - INFO - Request Method: GET
+2024-11-18 17:57:13,684 - INFO - Request URL: http://127.0.0.1:5000/login
+2024-11-18 17:57:13,684 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+
+
+2024-11-18 17:57:13,686 - INFO - Iniciando sesión.
+2024-11-18 17:57:13,696 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:13,696 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:13] "GET /login HTTP/1.1" 200 -
+2024-11-18 17:57:13,705 - INFO - Request Method: GET
+2024-11-18 17:57:13,706 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:57:13,706 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+
+
+2024-11-18 17:57:13,708 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:13,708 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:13] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:57:48,388 - INFO - Request Method: POST
+2024-11-18 17:57:48,388 - INFO - Request URL: http://127.0.0.1:5000/login
+2024-11-18 17:57:48,388 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Content-Length: 65
+Cache-Control: max-age=0
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Origin: http://127.0.0.1:5000
+Content-Type: application/x-www-form-urlencoded
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzupRg.Uh0zlA-EQMgjWxarJG1tBtoFYhM
+
+
+2024-11-18 17:57:48,390 - INFO - Request Body: b'email=estefania.lobo%40davinci.edu.ar&password=contrase%C3%B1a123'
+2024-11-18 17:57:48,390 - INFO - Iniciando sesión.
+Usuario encontrado: (2, 'estefania.lobo@davinci.edu.ar', 'scrypt:32768:8:1$5qBUpaU1NbaqZkoc$f3b78c740ce804de2c0d4041121689805ee488d1376422131ddb1a2a1e1de44ea0ae65232b06aee3fb6fdc6fc3673bdcb27864577ef57fcf9fcde42bbd532a08', 1)
+2024-11-18 17:57:48,398 - INFO - Intento de login con email: estefania.lobo@davinci.edu.ar
+Contraseña ingresada: contraseña123
+Contraseña almacenada en la base de datos: scrypt:32768:8:1$5qBUpaU1NbaqZkoc$f3b78c740ce804de2c0d4041121689805ee488d1376422131ddb1a2a1e1de44ea0ae65232b06aee3fb6fdc6fc3673bdcb27864577ef57fcf9fcde42bbd532a08
+2024-11-18 17:57:48,513 - INFO - Usuario estefania.lobo@davinci.edu.ar autenticado con éxito.
+2024-11-18 17:57:48,514 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:57:48,514 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:48] "POST /login HTTP/1.1" 302 -
+2024-11-18 17:57:48,517 - INFO - Request Method: GET
+2024-11-18 17:57:48,517 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto
+2024-11-18 17:57:48,517 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Referer: http://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAURH_FaG2MrNe1suq239CGIN0HEbgWWHYphPx71Ra6GgbmDOehbrKmduemLm8PNRw9VDsRuTU1qtetYKkD8dC4lfdTa7HbwF_lqK2q6_M6dn7ndleXYz-5t0LqotghaPBMySRjkQGBIFjy6LJGCDFZz0Zmt6CbNbB4zBKjZ8nsLIOlLM5FHTwAaI_ghIw4AklxyYuJIYrm4EgTIEsIGGyw_dr7pDnP3fx2Nt7_bEyv_JHK-mPWDpa0lTStNdcXSp9lwzIxnVPa-26vK_9S86j-H8zzGwpqWzs.ZzuqTA.zy14IeFkOvEXDs66YF1i_8Ylhno
+
+
+2024-11-18 17:57:48,528 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:48,529 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:48] "GET /buscarContacto HTTP/1.1" 200 -
+2024-11-18 17:57:48,541 - INFO - Request Method: GET
+2024-11-18 17:57:48,541 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:57:48,541 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqTA.vc-bHBgs2ZZdlx6gALUxiPzRvWA
+
+
+2024-11-18 17:57:48,543 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:48,543 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:48] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:57:53,970 - INFO - Request Method: GET
+2024-11-18 17:57:53,971 - INFO - Request URL: http://127.0.0.1:5000/agendaContacto
+2024-11-18 17:57:53,971 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqTA.vc-bHBgs2ZZdlx6gALUxiPzRvWA
+
+
+2024-11-18 17:57:53,992 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:57:53,992 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:53] "GET /agendaContacto HTTP/1.1" 200 -
+2024-11-18 17:57:54,000 - INFO - Request Method: GET
+2024-11-18 17:57:54,001 - INFO - Request Method: GET
+2024-11-18 17:57:54,001 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:57:54,001 - INFO - Request URL: http://127.0.0.1:5000/static/script.js
+2024-11-18 17:57:54,001 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqTA.vc-bHBgs2ZZdlx6gALUxiPzRvWA
+
+
+2024-11-18 17:57:54,001 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: script
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqTA.vc-bHBgs2ZZdlx6gALUxiPzRvWA
+If-None-Match: "1731013559.3546643-2219-2693274378"
+If-Modified-Since: Thu, 07 Nov 2024 21:05:59 GMT
+
+
+2024-11-18 17:57:54,003 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:54,004 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:54] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:57:54,004 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:54,005 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:54] "GET /static/script.js HTTP/1.1" 304 -
+2024-11-18 17:57:59,285 - INFO - Request Method: GET
+2024-11-18 17:57:59,285 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto
+2024-11-18 17:57:59,285 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/agendaContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqTA.vc-bHBgs2ZZdlx6gALUxiPzRvWA
+
+
+2024-11-18 17:57:59,296 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:57:59,296 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:59] "GET /buscarContacto HTTP/1.1" 200 -
+2024-11-18 17:57:59,305 - INFO - Request Method: GET
+2024-11-18 17:57:59,305 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:57:59,306 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqVw.sKjZO-cCyNbAnY5dM0xk5yEQFJg
+
+
+2024-11-18 17:57:59,307 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:57:59,308 - INFO - 127.0.0.1 - - [18/Nov/2024 17:57:59] "GET /static/styles.css HTTP/1.1" 304 -
+2024-11-18 17:58:04,864 - INFO - Request Method: GET
+2024-11-18 17:58:04,864 - INFO - Request URL: http://127.0.0.1:5000/buscarContacto?nombre=juan&apellido=&email=&telefono=
+2024-11-18 17:58:04,865 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://127.0.0.1:5000/buscarContacto
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqVw.sKjZO-cCyNbAnY5dM0xk5yEQFJg
+
+
+2024-11-18 17:58:04,882 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 17:58:04,883 - INFO - 127.0.0.1 - - [18/Nov/2024 17:58:04] "GET /buscarContacto?nombre=juan&apellido=&email=&telefono= HTTP/1.1" 200 -
+2024-11-18 17:58:04,891 - INFO - Request Method: GET
+2024-11-18 17:58:04,892 - INFO - Request URL: http://127.0.0.1:5000/static/styles.css
+2024-11-18 17:58:04,892 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Chromium";v="130", "Google Chrome";v="130", "Not?A_Brand";v="99"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: http://127.0.0.1:5000/buscarContacto?nombre=juan&apellido=&email=&telefono=
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+Cookie: session=.eJw9jstqwzAQRf9F62BkaUZjZdU_CaN5UIEbgxxnU_rvcVro8sK5h_Mdbj5s_wzXxzjsEm5dwzUYCEVCU06cshgJKZWsKNCiUKmc0ZLPsAjMkcxRmteK5s0gG2VtDlBjQSKKKASuyUHJuS5tSbVUj1ZAo5KYlyIll3yqETlam8MZcuw2_mrSOe2L-_ou2x_mfO88rVvbPpSf_S59Mj0mHic3ttV-X_Ml_BvSzwvYmkWq.ZzuqVw.sKjZO-cCyNbAnY5dM0xk5yEQFJg
+
+
+2024-11-18 17:58:04,893 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos        
+2024-11-18 17:58:04,894 - INFO - 127.0.0.1 - - [18/Nov/2024 17:58:04] "GET /static/styles.css HTTP/1.1" 304 -

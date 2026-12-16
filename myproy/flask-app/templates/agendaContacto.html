@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Gestión de Agenda de Contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Wolf Record</h1>
+    <ul>
+        <li><a href="/buscarContacto">Buscador de Contactos</a></li>
+        <li><a href="/agendaContacto">Agenda de Contactos</a></li>
+        <li><a href="/logout">Cerrar Sesion</a></li>
+    </ul>
+    <h1>Gestión de Agenda</h1>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="flashes">
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+
+    
+        <form id="contactForm" method="POST" action="{{ url_for('guardar_contacto') }}">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required><br>
+            
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" required><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            
+            <label for="telefono">Teléfono:</label>
+            <input type="text" name="telefono" id="telefono" value="{{ telefono }}">
+            
+            <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+            <input type="date" id="fechaNacimiento" name="fechaNacimiento" required><br>
+            
+            <label for="ubicacion">Ubicación:</label>
+            <input type="text" id="ubicacion" name="ubicacion" required><br>
+            
+            <label for="tags">Tags:</label>
+            <select id="tags" name="tags" multiple required>
+                <option value="Trabajo">Trabajo</option>
+                <option value="Amigo">Amigo</option>
+                <option value="Familiar">Familiar</option>
+                <option value="Proveedor">Proveedor</option>
+                <option value="Personal">Personal</option>
+            </select><br>
+        
+            <button type="submit">Guardar Contacto</button>
+        </form>
+
+    <h2>Contactos</h2>
+    <div id="contactList">
+
+        {% for contacto in contactos %}
+            <div>
+                <p><strong>Nombre:</strong> {{ contacto[1] }} {{ contacto[2] }}</p>
+                <p><strong>Email:</strong> {{ contacto[3] }}</p>
+                <p><strong>Teléfono:</strong> {{ contacto[4] }}</p>
+                <p><strong>Fecha de Nacimiento:</strong> {{ contacto[5] }}</p>
+                <p><strong>Ubicación:</strong> {{ contacto[6] }}</p>
+                <p><strong>Tags:</strong> {{ contacto[7] }}</p>
+                <button data-id="{{ contacto[0] }}" onclick="modificar(this)">Modificar</button>
+                <button data-id="{{ contacto[0] }}" onclick="eliminar(this)">Eliminar</button>
+
+
+            </div>
+        {% endfor %}
+    </div>
+
+    <div id="actions">
+        {% if current_user.role_id == 1 %}
+            <button onclick="consultar()" id="consultarBtn">Consultar</button>
+            <button onclick="eliminar()" id="eliminarBtn">Eliminar</button>
+            <button onclick="modificar()" id="modificarBtn">Modificar</button>
+            <button onclick="imprimir()" id="imprimirBtn">Imprimir</button>
+        {% elif current_user.role_id == 2 %}
+            <button onclick="consultar()" id="consultarBtn">Consultar</button>
+            <button style="display:none;" id="agregarBtn">Agregar</button>
+            <button style="display:none;" id="eliminarBtn">Eliminar</button>
+            <button style="display:none;" id="modificarBtn">Modificar</button>
+            <button style="display:none;" id="imprimirBtn">Imprimir</button>
+        {% endif %}
+    </div>
+    
+    
+</body>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</html>

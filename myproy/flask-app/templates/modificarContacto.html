@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Modificar Contacto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos_principal/estilos.css') }}"> 
+</head>
+<body>
+    <h1>Wolf Record</h1>
+    <ul>
+        <li><a href="/buscarContacto">Buscador de Contactos</a></li>
+        <li><a href="/agendaContacto">Agenda de Contactos</a></li>
+        <li><a href="/logout">Cerrar Sesion</a></li>
+    </ul>
+    <h1>Modificar Contacto</h1>
+
+    <form method="POST" action="{{ url_for('modificarContacto', id_contacto=contacto[0]) }}">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" value="{{ contacto[1] }}" required>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" name="apellido" id="apellido" value="{{ contacto[2] }}" required>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" value="{{ contacto[3] }}" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="text" name="telefono" id="telefono" value="{{ contacto[4] }}" required>
+
+        <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+        <input type="date" name="fechaNacimiento" id="fechaNacimiento" value="{{ contacto[5] }}" required>
+
+        <label for="ubicacion">Ubicación:</label>
+        <input type="text" name="ubicacion" id="ubicacion" value="{{ contacto[6] }}" required>
+
+        <label for="tags">Etiquetas:</label>
+        <input type="text" name="tags" id="tags" value="{{ contacto[7] }}" placeholder="Etiqueta1,Etiqueta2">
+
+        <button type="submit">Guardar Cambios</button>
+        <a href="{{ url_for('agenda_contacto') }}">Cancelar</a>
+    </form>
+</body>
+</html>

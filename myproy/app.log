@@ -1,0 +1,211 @@
+2024-11-24 18:42:49,238 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on https://127.0.0.1:5000
+ * Running on https://192.168.0.68:5000
+2024-11-24 18:42:49,238 - INFO - [33mPress CTRL+C to quit[0m
+2024-11-24 18:42:55,449 - INFO - Request Method: GET
+2024-11-24 18:42:55,449 - INFO - Request URL: https://127.0.0.1:5000/
+2024-11-24 18:42:55,449 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:55,454 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:55,454 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:55] "GET / HTTP/1.1" 200 -
+2024-11-24 18:42:55,466 - INFO - Request Method: GET
+2024-11-24 18:42:55,466 - INFO - Request URL: https://127.0.0.1:5000/static/styles.css
+2024-11-24 18:42:55,467 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: https://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:55,468 - INFO - Request Method: GET
+2024-11-24 18:42:55,469 - INFO - Request URL: https://127.0.0.1:5000/static/img/lobo_4.png
+2024-11-24 18:42:55,469 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Referer: https://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:55,495 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:55,495 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:55] "GET /static/img/lobo_4.png HTTP/1.1" 200 -
+2024-11-24 18:42:55,503 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:55,503 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:55] "GET /static/styles.css HTTP/1.1" 200 -
+2024-11-24 18:42:55,562 - INFO - Request Method: GET
+2024-11-24 18:42:55,563 - INFO - Request URL: https://127.0.0.1:5000/favicon.ico
+2024-11-24 18:42:55,563 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Referer: https://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:55,564 - ERROR - Página no encontrada: https://127.0.0.1:5000/favicon.ico
+2024-11-24 18:42:55,564 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:55,564 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-11-24 18:42:57,098 - INFO - Request Method: GET
+2024-11-24 18:42:57,098 - INFO - Request URL: https://127.0.0.1:5000/login
+2024-11-24 18:42:57,098 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: https://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:57,099 - INFO - Iniciando sesión.
+2024-11-24 18:42:57,102 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:57,103 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:57] "GET /login HTTP/1.1" 200 -
+2024-11-24 18:42:57,161 - INFO - Request Method: GET
+2024-11-24 18:42:57,161 - INFO - Request URL: https://127.0.0.1:5000/static/styles.css
+2024-11-24 18:42:57,161 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua-Platform: "Windows"
+If-None-Match: "1731013972.6373496-3823-3163495301"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+If-Modified-Since: Thu, 07 Nov 2024 21:12:52 GMT
+Sec-Ch-Ua-Mobile: ?0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Referer: https://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:42:57,163 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:42:57,163 - INFO - 127.0.0.1 - - [24/Nov/2024 18:42:57] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2024-11-24 18:43:18,184 - INFO - Request Method: POST
+2024-11-24 18:43:18,185 - INFO - Request URL: https://127.0.0.1:5000/login
+2024-11-24 18:43:18,185 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Content-Length: 52
+Cache-Control: max-age=0
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Origin: https://127.0.0.1:5000
+Content-Type: application/x-www-form-urlencoded
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: https://127.0.0.1:5000/login
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:43:18,186 - INFO - Request Body: b'email=juan%40example.com&password=contrase%C3%B1a123'
+2024-11-24 18:43:18,186 - INFO - Iniciando sesión.
+2024-11-24 18:43:22,268 - ERROR - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 335, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'localhost:3306' (10061)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\Users\loboe\OneDrive\Escritorio\myproy\flask-app\app.py", line 135, in login
+    conn = conectar_db()
+  File "c:\Users\loboe\OneDrive\Escritorio\myproy\flask-app\app.py", line 51, in conectar_db
+    conn = mysql.connector.connect(**db_config)
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 151, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\abstracts.py", line 1426, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\loboe\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 340, in _open_connection
+    raise get_mysql_exception(
+        msg=err.msg, errno=err.errno, sqlstate=err.sqlstate
+    ) from err
+mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+2024-11-24 18:43:22,283 - ERROR - Error interno del servidor: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application. en la URL: https://127.0.0.1:5000/login
+2024-11-24 18:43:22,283 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:43:22,283 - INFO - 127.0.0.1 - - [24/Nov/2024 18:43:22] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2024-11-24 18:43:24,328 - INFO - Request Method: GET
+2024-11-24 18:43:24,328 - INFO - Request URL: https://127.0.0.1:5000/login
+2024-11-24 18:43:24,328 - INFO - Request Headers: Host: 127.0.0.1:5000
+Connection: keep-alive
+Sec-Ch-Ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Dest: document
+Referer: https://127.0.0.1:5000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: es-ES,es;q=0.9,gl;q=0.8
+
+
+2024-11-24 18:43:24,329 - INFO - Iniciando sesión.
+2024-11-24 18:43:24,330 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-24 18:43:24,330 - INFO - 127.0.0.1 - - [24/Nov/2024 18:43:24] "GET /login HTTP/1.1" 200 -

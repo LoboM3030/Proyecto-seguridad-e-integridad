@@ -1,0 +1,533 @@
+2024-11-18 23:48:32,046 - INFO - Request Method: POST
+2024-11-18 23:48:32,046 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:32,046 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:32,046 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:32,046 - INFO - Iniciando sesión.
+2024-11-18 23:48:32,053 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:32,168 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:32,168 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,169 - INFO - Request Method: GET
+2024-11-18 23:48:32,169 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:32,170 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj1tv4jAQhf8KynO3Ms7FMW8VlNYRDgsEaNitkOMLccCErRMRUvW_r-m-7MNoNEcz3znz6e3VidlSWm_069MbNK55tuVcWus9eOSsua4HQg6stPp3C4DyzwPZ6aa2tff-9f7g7j-kLb1R89FKN2nhjbwYowDGCkAesyJEkHEAsJJQRAGCQLA48sNhBCMVxQwqyTG-bysUKS5DNfQRE7jAgfALhAuII4ERCDFSDoRCwRTyIy4hRn4cO3osgUMLJ0opGWJIueT71sqPf2n8MAZOYd9P7Zv6KM9OlbekLF64nuuErHsyTDWx5LwM-ZhE5Hh524wT_OiWDDebnjlxZ6aWw7Ul5lQKN9OM9zQ7Bulk3VF91ey8vJCq1rSifjoRVWryhk4WXX4DIK8InGWHMDWLhpo8oNXBldDUTDVxt-L1dN2tnLGZVjnc9Px2D5MOc-18-nVAx1ddmMQ4fpf2tJtnB5Bmz7fZOKm4_63rFCaneeaYE9Lk2TO4-9Lt8jjLSpNv102-3VXzjLu85ZFODt3dd_dWXv9jBtQx1eKxFaxF6eIya_HTz-sBnV5x_eNlNqXZXG6Gi1Un93-yVUkhCryvv_mEu7s.Zzv8gA.kZVOh3ocOBXejjkskDgbdyPO-hs
+
+
+2024-11-18 23:48:32,182 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,332 - INFO - Request Method: POST
+2024-11-18 23:48:32,332 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:32,333 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 46
+
+
+2024-11-18 23:48:32,333 - INFO - Request Body: b'email=test@example.com&password=wrong_password'
+2024-11-18 23:48:32,333 - INFO - Iniciando sesión.
+2024-11-18 23:48:32,340 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:32,454 - WARNING - Credenciales incorrectas para el usuario test@example.com.
+2024-11-18 23:48:32,457 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,612 - INFO - Request Method: POST
+2024-11-18 23:48:32,612 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:32,613 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 59
+
+
+2024-11-18 23:48:32,613 - INFO - Request Body: b'email=no_existe@example.com&password=alguna_contrase%C3%B1a'
+2024-11-18 23:48:32,613 - INFO - Iniciando sesión.
+2024-11-18 23:48:32,619 - INFO - Intento de login con email: no_existe@example.com
+2024-11-18 23:48:32,620 - WARNING - Credenciales incorrectas para el usuario no_existe@example.com.
+2024-11-18 23:48:32,620 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,768 - INFO - Request Method: POST
+2024-11-18 23:48:32,768 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,768 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 61
+
+
+2024-11-18 23:48:32,769 - INFO - Request Body: b'email=admin@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:32,776 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,776 - INFO - Request Method: GET
+2024-11-18 23:48:32,776 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,776 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiRXN0ZSBlbWFpbCB5YSBlc3RcdTAwZTEgcmVnaXN0cmFkby4iXX1dfQ.Zzv8gA._6WQchewIZKDhjD-m__m2yHx-Uc
+
+
+2024-11-18 23:48:32,793 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,794 - INFO - Request Method: POST
+2024-11-18 23:48:32,794 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,794 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 61
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzv8gA.ETw6E6M-IevzOx1_W9IpDU8d9gg
+
+
+2024-11-18 23:48:32,794 - INFO - Request Body: b'email=admin@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:32,801 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,802 - INFO - Request Method: GET
+2024-11-18 23:48:32,802 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,802 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiRXN0ZSBlbWFpbCB5YSBlc3RcdTAwZTEgcmVnaXN0cmFkby4iXX1dLCJfZnJlc2giOmZhbHNlfQ.Zzv8gA.5NlSwAB4zZ4eh-wQ-bNIPOz-yFc
+
+
+2024-11-18 23:48:32,802 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,961 - INFO - Request Method: POST
+2024-11-18 23:48:32,961 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,961 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 44
+
+
+2024-11-18 23:48:32,961 - INFO - Request Body: b'email=&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:32,968 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:32,969 - INFO - Request Method: GET
+2024-11-18 23:48:32,969 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:32,969 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiUG9yIGZhdm9yLCBjb21wbGV0ZSB0b2RvcyBsb3MgY2FtcG9zLiJdfV19.Zzv8gA.slDqHA7V40-nZYRPZZTCXHr0lhY
+
+
+2024-11-18 23:48:32,969 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,128 - INFO - Request Method: POST
+2024-11-18 23:48:33,128 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:33,129 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:33,129 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:33,129 - INFO - Iniciando sesión.
+2024-11-18 23:48:33,135 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:33,250 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:33,250 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,251 - INFO - Request Method: GET
+2024-11-18 23:48:33,251 - INFO - Request URL: http://localhost/buscarContacto?nombre=Pablo
+2024-11-18 23:48:33,251 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj1tv4jAQhf8KynO3Ms7FMW9dLl2jxmlLEmp2K-T40jgQoDgIkqr_fQ37sk-jOTrznTNf3lpvua2U9Ua_v7xB64ZnT0Ioa707j-yMMPuBVAOrrPlzAkD7u4G6mHZv99779_uduz8qW3mj9nhSbjPSG3kxRgGMNYAi5mWIIBcAYK2gjAIEgeRx5IfDCEY6ijnUSmB8dWsUaaFCPfQRl7jEgfRLhEuII4kRCDHSDoRCyTXyI6EgRn4cO3qsgENLJyqlOOJIu-brk1XHf238MA6dwm9Prdv9Ru2cqrp5VT4Kk5o5yXsypIZYsnsNxZhEZHN4K8ZzfO9MjWiKnjtx1cysgLklzbaSbk8y0SfZJqCT_JJ0Z8N3rwdS7026pIbVxZY2Ly1t8mGyAIBl1ebJedNH0iYTErJs47MsD2gtK2LORv7anlcLF9zMagaLXnTXMnTIjMvpnW9xNmUzbxz_QvvkkmYfgGbT_mk8r4V_0w1bJj6t845C1qYTAhIDAIVJf8udfLSsnw5Z_dOs6ocuzXL_mrt6q87_MYPEMfXL_QNoM7WfTVfP9PD5nCIt41mBPxf8qA7dBc12zfLHtGDso2Pe91-bm7ug.Zzv8gQ.X-dkMMxeojbetb66WzhkvvvL9aI
+
+
+2024-11-18 23:48:33,265 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,432 - INFO - Request Method: POST
+2024-11-18 23:48:33,432 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:33,432 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:33,432 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:33,432 - INFO - Iniciando sesión.
+2024-11-18 23:48:33,439 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:33,554 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:33,554 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,555 - INFO - Request Method: POST
+2024-11-18 23:48:33,555 - INFO - Request URL: http://localhost/guardar_contacto
+2024-11-18 23:48:33,555 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 141
+Cookie: session=.eJxNj1tv4jAQhf8KynNVGSexYx7LZessDgXCLbsVchybOJDQxUEBV_3va7ov-zSaozPfOfPp7dWJm1Iab_Dr0-u1bnjmKoQ0xnvyaKOFPvcK2TPS6N9XAJTf9ORNt2dz9t6_3p_c_UWa0hu0l6t0my68gRcRHMBIASginocYcgEAURIWKMAQFDxCfthHECkUcaikIOThVhgpIUPV9zEvSE6Cws8xySFBBcEgJFg5EA4LrrCPhIQE-1Hk6JEEDl04UUrJMcfKNd9fjbz8a-OHEXIK_35q356PsnGqvMdl_kPomY7pytJ-oqmhzSIUQ4ro8WO7Hsbk2ZlqUa8td2JWT4yAK0PrU1m4naXCsvQYJKPVjd07zZvFB63OOhst6myTVMyKlsH4OFsCMEvn9-mGdtno0CZ23Gc2ObJq3DlGSHWni9dTly1dcD2pdnBtxf1RJunvtMuxqyBxnryOa8e_JZbdZukBJOnYTodxJfxvXe-qxSnbUJ_BcZts1mXmcndVUk7TA2QVa5llwLXyZyNhs3oFHrnZtuz-YwbMMdX8-fVl_ufnApIuSBGvTpS9nQTa7LqLqpfpkL6BZlJv4X0-XQvv6y8jN7vh.Zzv8gQ.fV1autbtwm4zKTQ6AEXiZNtmxvU
+
+
+2024-11-18 23:48:33,555 - INFO - Request Body: b'nombre=Juan&apellido=Gonzalez&email=juan.gonzalez@example.com&telefono=987654321&fechaNacimiento=1990-05-15&ubicacion=Buenos+Aires&tags=amigo'
+2024-11-18 23:48:33,576 - INFO - Nuevo contacto guardado: Juan Gonzalez (juan.gonzalez@example.com)
+2024-11-18 23:48:33,576 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,577 - INFO - Request Method: GET
+2024-11-18 23:48:33,577 - INFO - Request URL: http://localhost/agendaContacto
+2024-11-18 23:48:33,577 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxlj1uP2jAQhf8KyjNCxrk45nG5dJ3isEC4pV0hxxfiQJItDgpktf-93m0fKvVpNEdnvnPm3TmqCzO5NM7ox7vTa-xwzI1zaYzTd0ilua57QvaMNPrnDQDlVj15101tauf1o___ybiuGsabune6satgov5rZ6WsGjmwR699G3qVJndGzfUm7aaFM3JCjDwYKgB5yDIfQcYBwEpCEXgIAsHCwPWHAQxUEDKoJMf4061QoLj01dBFTOAMe8LNEM4gDgRGwMdIWRDyBVPIDbiEGLlhaOmhBBYtrCilZIghZbsfb0Ze_7Rx_TCwCvt669jUZ1lZVT6iPPvG9UJHZNORYayJIdXK52MSkPPbfjuO8MCaSl5uO2bFtJwZDjeGlJdc2J0mvKPJ2Ysnmzt9tJpVqzdS1DqdrMp0Fxe04w2F0XmxBmCRLB_zHWnTyamJu-mQdvGZFtPWMnyiWy2eL226tsHlrDjAbccfn2Xi4UHbnG7jxdaTlVFp-fe4o_dFcgJxMu3m46jg7peuD8Xqku6IS-G0iXfbPLW5hyLO58kJ0oI2tKPAtnIXE96l5QZ85qb7vP2H6VHLVMvB89Py1_cVxK2XBKy4EPpy4cHu0F5VuU7G5AVUs3IPH8v5ljsfvwECx86C.Zzv8gQ.P8Fki0sMHH0_RhBVfeZ8OFMiw_w
+
+
+2024-11-18 23:48:33,593 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,760 - INFO - Request Method: POST
+2024-11-18 23:48:33,760 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:33,761 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 628
+
+
+2024-11-18 23:48:33,761 - INFO - Request Body: b'email=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com&password=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+2024-11-18 23:48:33,761 - INFO - Iniciando sesión.
+2024-11-18 23:48:33,761 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,909 - INFO - Request Method: POST
+2024-11-18 23:48:33,909 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:33,909 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 73
+
+
+2024-11-18 23:48:33,909 - INFO - Request Body: b'email=email_incorrecto_sin_arroba_y_dominio&password=valid_password&rol=1'
+2024-11-18 23:48:33,916 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:33,917 - INFO - Request Method: GET
+2024-11-18 23:48:33,917 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:33,917 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZXJyb3IiLCJGb3JtYXRvIGRlIGVtYWlsIGludmFsaWRvIl19XX0.Zzv8gQ.CFmWINzrDoFM4Q1FkfNhbyiWnAw
+
+
+2024-11-18 23:48:33,917 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,066 - INFO - Request Method: POST
+2024-11-18 23:48:34,066 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,067 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 69
+
+
+2024-11-18 23:48:34,067 - INFO - Request Body: b'email=nuevo.usuario@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:34,203 - INFO - Nuevo usuario registrado con email: nuevo.usuario@example.com
+2024-11-18 23:48:34,203 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,204 - INFO - Request Method: GET
+2024-11-18 23:48:34,204 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:34,204 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsic3VjY2VzcyIsIlJlZ2lzdHJvIGV4aXRvc28uIFBvciBmYXZvciwgaW5pY2lhIHNlc2lcdTAwZjNuLiJdfV19.Zzv8gg.RcgbOnrnqcaff1KMw24AtXzQV_Y
+
+
+2024-11-18 23:48:34,204 - INFO - Iniciando sesión.
+2024-11-18 23:48:34,205 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,373 - INFO - Request Method: POST
+2024-11-18 23:48:34,373 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,373 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 44
+
+
+2024-11-18 23:48:34,373 - INFO - Request Body: b'email=&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:34,380 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,381 - INFO - Request Method: GET
+2024-11-18 23:48:34,381 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,381 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiUG9yIGZhdm9yLCBjb21wbGV0ZSB0b2RvcyBsb3MgY2FtcG9zLiJdfV19.Zzv8gg.qJXWiKp6UoL0tUEaGBWujWDUj1k
+
+
+2024-11-18 23:48:34,381 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,534 - INFO - Request Method: POST
+2024-11-18 23:48:34,535 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:34,535 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:34,535 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:34,535 - INFO - Iniciando sesión.
+2024-11-18 23:48:34,541 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:34,655 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:34,655 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,656 - INFO - Request Method: GET
+2024-11-18 23:48:34,656 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:34,656 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj1tvozAQhf9KxHNVGTtg3LeKXNYoOEoLobBbRcSXxRCSbEwKoep_X6f7sk-jOTrznTOfzk4dSlNJ4zz9_HQmnR2OuXIujXEeHHrUXJ8mQk6MNPrXFQCFjhM56O5kTs771_uDvb9IUzlP3eUq7aaF8-QEBE9hoADkQbn3MCw5AERJKPwphkCUgY8814e-8oMSKskJubsV9hWXnnIRLgXZk6lAe0z2kPiCYOARrCwIe6JUGPlcQoJREFh6IIFFCytKKUtcYmWb765GXv61QR6BVim_n9p1p0YerSpvUbVfcr3WEU1H6jJNDT2-eDykPm3Ob9swIo_W1PJ2O5ZWLNqF4TA1tD1Uwu5xwsc4aaZslg4s7HV5fDnT-qTzeu7l7RwVy7SLk0VThACwlqJVUrXrLO_Y2Lh5vTiwhN_iLNJU91r8OPTFqw1uF3UOtyO_3cswN9c2Z0y92Hr2bdRa_sDGeFgnvwFL5mAVRjVH37pmNYXr2fNYtHlXZJs-vwFQzOJ-lS2qdRZ3xTLvWRa7RTJ3WUbBPbd4q_r_mNPYMtXm8aNGKUfJ-TiEYgBxs0lnafWsxtRPEP0TLtjrwFUhd3MBnK-_hfq7Ig.Zzv8gg.YCPP_QsoIpAiDn31ox6i5Z6anSY
+
+
+2024-11-18 23:48:34,664 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,817 - INFO - Request Method: POST
+2024-11-18 23:48:34,818 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,818 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 63
+
+
+2024-11-18 23:48:34,818 - INFO - Request Body: b'email=simpson@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:34,825 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,826 - INFO - Request Method: GET
+2024-11-18 23:48:34,826 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,826 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiRXN0ZSBlbWFpbCB5YSBlc3RcdTAwZTEgcmVnaXN0cmFkby4iXX1dfQ.Zzv8gg.ZA6bKWmacbNfSFMAhHfAs01o9rs
+
+
+2024-11-18 23:48:34,826 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,827 - INFO - Request Method: POST
+2024-11-18 23:48:34,827 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,827 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 66
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzv8gg.otdb8Zh1EIgIUqAYzcHdg_5VbMg
+
+
+2024-11-18 23:48:34,827 - INFO - Request Body: b'email=simpson@example.com&password=contrase%C3%B1a_diferente&rol=2'
+2024-11-18 23:48:34,833 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,834 - INFO - Request Method: GET
+2024-11-18 23:48:34,834 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:34,834 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiRXN0ZSBlbWFpbCB5YSBlc3RcdTAwZTEgcmVnaXN0cmFkby4iXX1dLCJfZnJlc2giOmZhbHNlfQ.Zzv8gg.pfkOePqMsC1q_0SAERk-kO50iGY
+
+
+2024-11-18 23:48:34,834 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:34,987 - INFO - Request Method: GET
+2024-11-18 23:48:34,988 - INFO - Request URL: http://localhost/user/3
+2024-11-18 23:48:34,988 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+
+
+2024-11-18 23:48:34,988 - WARNING - Acceso no autorizado: http://localhost/user/3
+2024-11-18 23:48:34,988 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,140 - INFO - Request Method: POST
+2024-11-18 23:48:35,140 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:35,140 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 72
+
+
+2024-11-18 23:48:35,141 - INFO - Request Body: b'email=usuario.consulta@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:35,147 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,148 - INFO - Request Method: GET
+2024-11-18 23:48:35,148 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:35,148 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsiZGFuZ2VyIiwiRXN0ZSBlbWFpbCB5YSBlc3RcdTAwZTEgcmVnaXN0cmFkby4iXX1dfQ.Zzv8gw.VBewkZHZ35yxBGQc321B9W6KlfY
+
+
+2024-11-18 23:48:35,149 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,149 - INFO - Request Method: POST
+2024-11-18 23:48:35,149 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:35,149 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 66
+Cookie: session=eyJfZnJlc2giOmZhbHNlfQ.Zzv8gw.Uo7bJC0lWUAfxLIgTsZk9uAOexs
+
+
+2024-11-18 23:48:35,149 - INFO - Request Body: b'email=usuario.consulta@example.com&password=contrase%C3%B1a_valida'
+2024-11-18 23:48:35,149 - INFO - Iniciando sesión.
+2024-11-18 23:48:35,156 - INFO - Intento de login con email: usuario.consulta@example.com
+2024-11-18 23:48:35,270 - INFO - Usuario usuario.consulta@example.com autenticado con éxito.
+2024-11-18 23:48:35,270 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,271 - INFO - Request Method: GET
+2024-11-18 23:48:35,271 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:35,271 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj11zojAUhv-Kw3W3A-EjxDtX1MJKbCvSwm7HCSGRAJGuwUHp9L83dm_2KnPenDzPmw9jz1uiKqaM6e8PY9Lrw1BnSplSxp0RHgUV3aRkE8WU-HM2TW4fJ-wi-k51xtvn251-f2KqMqb96cz0JEpjavgIOsDnJqA-KVwICDVNxBkoPQcCsyS-Z7uWBzzu-QRwRhG6bXPoccpcbtmQlKhATmkXEBUAeSWCposg1yDoloRD26MMIGj7vqb7zNToUoeMMQIJ5Lr5_qzY6V8bAKGrE_L9qX3fNeyoU3aNqmJFxUZE4W4MLSxCFR6fXToPvbB5f03nEbrXS5LKdCQ6zOVSUbBToWyrUs9xQsc4aRwc7C54OwhyfH4P605k48zMg8WQyazPXxYjFqa5CdJ2nVQNHmc9BlETy3CMV6nI5MIKxSDKh3bIt1osl3UG0pFeb2WwlQntqal94xcykpp_wWN82SQHEycLaz2P9O13LuJgN8QgqvJg1mdj2sTai4PYXb9oX_DUb5JIxvXMwgFucf2zunnz12r4j-nEmsmf7iW5_vLEo_cX12nlWLB-P1wL69Cu51u_s4fqx_Jh-XiwNqtmZ3x-AaVgurc.Zzv8gw.Og-ZCBjzWtZL4ugkeNzRXIIW2Cw
+
+
+2024-11-18 23:48:35,279 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,280 - INFO - Request Method: GET
+2024-11-18 23:48:35,280 - INFO - Request URL: http://localhost/
+2024-11-18 23:48:35,280 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNjkFzojAcR78L590OBEhIb1bUwprQVqCFixNCIgGirtBB6ex339i97DEv_3nv92Xt5UUMjfU4Xj7FD2uvauvRCjDyQCBtwANW-QgwbttYClBDDwG7ZgF0fQcCKGHAgBQc4_u1RFBy4UvHRazGFfZqt0K4AhjWGNk-RtKIkF8ziVzIBcDIDQJjD4Rt1LWBQgiGGJKWGfI5iMu_NQAh3xDGuRiG_XjqxNFQcYubasNVouIomyOHqmiIjm8-X0Yw6s4f-TLGD-ZIc53PzMBSrwcOsiHSfVObN0n5TNLOo2F2pbtJsePbOWpPqpgXdhmupkIXY_m-mqmy7STM-23adHRejBTEHdHRTDa5KvTKidSk6ud-KncmrNdtAfKZ3-5jqFMo02m5e_dXOtbGf6UzuSbpwabpytkuY_P7zRUJs4mAuCnDxVjMeUdMl4bE376bXvg6JmmsSbtwaEh72j4192750Uz_OT1inPL1QbPbL6he4G_a5o3noPZ8uFXOod8ud8HJnZqf6-f1y8FJNl1m_fkLhVulJg.Zzv8gw.GVpmwoZx8P1Am0RMpQdqfOcJdGI
+
+
+2024-11-18 23:48:35,288 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,443 - INFO - Request Method: POST
+2024-11-18 23:48:35,443 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:35,443 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:35,443 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:35,443 - INFO - Iniciando sesión.
+2024-11-18 23:48:35,450 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:35,564 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:35,565 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,565 - INFO - Request Method: GET
+2024-11-18 23:48:35,565 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:35,565 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj91y2jAQhV-F8XWaEfKPLO5SCFQUyROwAbvNMLYs1bIRpJEJoEzePSK96dXOnjn7nbPv3k7uS9MI441-vXuD3g3PnDgXxnh3Hjkoro6DWgyMMOr3CQDpHwbiovqjOXrPH8937v5VmMYb9a8n4TZVeyMvxiiAsQSQx2UVIlhyALAUsI4CBEFdxpEfDiMYySguoRQc45tbokhyEcqhj8oaVzio_QrhCuKoxgiEGEkHQmFdSuRHXECM_Dh29FgAh66dKIQoUYmka747GfH6r40f4sgp5ddTu_7YiYNTxXXeVDOuEjUnmSVDpoghh2XIxyQi3ct2PZ7je2fSXK9t6cRCTw2HmSF639Rupym3NO0CNskubHVW5WH5QtqjSmZMF5PMUvvQs0mxpysAkkkHFmnT0pT2VOeXYkZDBjNbtNOOqLOqf-zPxcoF62mbw7Xl11sZNsyVy7FZyJyn0nPt-Bdm6SVJ_wCWPg4X43nL_S9d5Trz6Wyq2OShTzZPkI4ByDdFu0i7K9089hRSwPSyLdocJJvl_pZbbJvzf8yAOqZ8um8sZlsc6EVE_GSdLexPEr-BNxDI798Ipm2vQZrY-i9dBt7HJ1wSudw.Zzv8gw.o3wLaIP8iGJ8It_hkhikjMUk9rU
+
+
+2024-11-18 23:48:35,574 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,574 - INFO - Request Method: POST
+2024-11-18 23:48:35,574 - INFO - Request URL: http://localhost/guardar_contacto
+2024-11-18 23:48:35,574 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 10131
+Cookie: session=.eJxNjk1z2jAARP-Lz21GyLZk5ZZCoKJInoAN2BdG1kctG5EUOwGU6X-vaC897pudt_sZHcxZD230OJ7f9ZfoYFX0GGUEJzAzAMpMNCmGQgJAjIYKJRgCJTIUpxMEkUGZgEZLQu5tg5GROjWTGAtFGpKouMGkgQQpgkFKsAkinCphcIykhgTHWRbsmQZBrQLUWgsssInCkfdBn_-9iVOCAhFS6mE4jK-9PgWqb8u2WUib2yUtPZ1wSwd6WqdyShHt3_bb6ZI8hJKTbutFgLWbDxKWA3XHVoXMCulZ0Sd8Vl755mLFaf1Gu1ebL7irZ6Vn_mnks_rINgDksx6sirZjBRuZq671gqUclr7u5j21F6u-Hy_1Jgy7eVfBrZe3-xk-qWzY8WXKQ6dxSxf8V-7ZNS9-Al48T1bTZSfjv9xWrozZYm757GnMdy-QTQGodnW3Kvob2z2PDDLA3bqruwrku_Xxvlvv28t_zoQFp3l5aD3he5K4FaJxvi1X_gfNPsAHSMy3r5SwbnSgyL36xdZJ9PsPPA2kSw.Zzv8gw.BrC04EPLhsV353BBInGSAsIHO70
+
+
+2024-11-18 23:48:35,575 - INFO - Request Body: b'nombre=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&apellido=Apellido&email=contacto.largo@example.com&telefono=123456789&fechaNacimiento=1990-01-01&ubicacion=Lugar&tags=amigo'
+2024-11-18 23:48:35,582 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,727 - INFO - Request Method: POST
+2024-11-18 23:48:35,727 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:35,728 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 344
+
+
+2024-11-18 23:48:35,728 - INFO - Request Body: b'email=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com&password=correct_password'
+2024-11-18 23:48:35,728 - INFO - Iniciando sesión.
+2024-11-18 23:48:35,728 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:35,876 - INFO - Request Method: POST
+2024-11-18 23:48:35,876 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:35,877 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 332
+
+
+2024-11-18 23:48:35,877 - INFO - Request Body: b'email=test@example.com&password=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+2024-11-18 23:48:35,877 - INFO - Iniciando sesión.
+2024-11-18 23:48:35,877 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,023 - INFO - Request Method: POST
+2024-11-18 23:48:36,023 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:36,023 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 356
+
+
+2024-11-18 23:48:36,023 - INFO - Request Body: b'email=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com&password=contrase%C3%B1a_valida&rol=1'
+2024-11-18 23:48:36,030 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,177 - INFO - Request Method: POST
+2024-11-18 23:48:36,177 - INFO - Request URL: http://localhost/registro
+2024-11-18 23:48:36,177 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 338
+
+
+2024-11-18 23:48:36,177 - INFO - Request Body: b'email=test@example.com&password=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&rol=1'
+2024-11-18 23:48:36,185 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,332 - INFO - Request Method: POST
+2024-11-18 23:48:36,332 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:36,332 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:36,332 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:36,332 - INFO - Iniciando sesión.
+2024-11-18 23:48:36,339 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:36,453 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:36,453 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,454 - INFO - Request Method: GET
+2024-11-18 23:48:36,454 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:36,454 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj11vmzAUhv9KxHVXGYMxzl2UD-YokDUhXWGrImPsYsBJFpOSUPW_z-ludmWdV-c8z-sPZy9bZiphnPGvD2fU2ccxF86FMc6DQw-Kq-OoFCMjjPp9AUB6h5G4qu5ojs7r5-uDvT8LUznj7nwRdlKlM3ZCgn0YSgB5yAqEIeMAEClgGfgYgpKFgYfcAAYyCBmUghNy35Y4kFwg6XqYlaQgfukVmBSQBCXBABEsLQijkknsBVxAgr0wtPRQAIsubSiEYJhhaZvvL0ac_7XxAuDahH19at8dG3GwqbgtqyLiaq2WdDdQN1HU0MMG8SkNaHN6eZ4uyaNd0lw_D8yGuV4YDneG6rYq7RynfIjTxk9mu2uiesUOmxOtjyqu3_wkilEe0S5LqbveApDVjbf6OUfxMOni2aTP00Wb6_i2nlFE7W35ve3zrRXrRZ3B54Hf7mUSN1PWM2R9vO1VoZfa8q_JEF_X6RtI0jlcTZc1975ylc82bV43lvlkHc2QKQDW0aK13lue8i6uJyAbKErgzs_1pr5785eq_4_px5Ypnx7feXdCN52cZLRy5-fTj3w70VPY_iHbNkzawnzbnSNUgWjTO59_AUbkuzA.Zzv8hA.nQmKE5T_6C-3Cfdo2QvOHrG4hrk
+
+
+2024-11-18 23:48:36,462 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,463 - INFO - Request Method: GET
+2024-11-18 23:48:36,463 - INFO - Request URL: http://localhost/buscarContacto?nombre=
+2024-11-18 23:48:36,463 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNjl2TmyAYRv-L1-0OoojsXSYflkww3WjSlZsMIqyoZNPo1uhO_3tJe9NLzryc83x6Z31Tfe09D7cP9cU7m8p79mKCQxhrAGUsSoShkAAQrWAVhRiCSsRRgPwIRjqKBdRKEvK41jjSUiHtB1hUpCRhFZSYlJBEFcEAEaydCKNKaBxEUkGCgzh29lgBp64cVEoJLLD23JCPXt3-rQki4DsipFR9fx7eW3VxVE3bukyk2ZstPc7UTw3t6eWA5JJGtL2-npZb8uSOrLSnWTjI7aaX8NhT29WVe7Nczixvw3R1vKdmNOJyuNLm3bDmLUwThnhChyKn_j4DoGjaYPdjjdi8GNhqMfJ803HLpv2KIur-Vt-6kWcubDdNAU-znB5jUr8wrjMXI8tGU9qtdf57OrP7Pn8Dab6Gu-W2kcFfbvjq0PGmdc4X12jnwgCwTzad6048lwNrFqCYKUrhMeT20Dy6_LUe_3OGzDn1y9MvOVzRZNOrTnb--nb9zrOFXcLuJ8m6OO3K_uvxlqAaJIfR-_0HJt-lnw.Zzv8hA.DpsvvZQ2R5gVCSmaNMVI6SGzauU
+
+
+2024-11-18 23:48:36,470 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,624 - INFO - Request Method: POST
+2024-11-18 23:48:36,624 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:36,624 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:36,624 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:36,624 - INFO - Iniciando sesión.
+2024-11-18 23:48:36,631 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:36,745 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:36,745 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,746 - INFO - Request Method: GET
+2024-11-18 23:48:36,746 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:36,746 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj91uozAQhV8l4rqqjPkx7t1uaLpGxVFSCIHdKjLGDiYhRDEphKrvvm72Zq9Gc3TmO2c-rZ08Ml0LbT39_rRmvRmWvnIutLYeLHJSXHWzSsy00OrPFQDpnGZiVH2nO-v96_3B3F-Erq2n_nIVZlOV9WQFGLkwkADygJUegowDgKWAle8iCCoW-I5n-9CXfsCgFBzjb7dEvuTCk7aDWIVL7FZOiXAJsV9hBDyMpAEhr2ISOT4XECMnCAw9EMCgKyMKIRhiSJrmu6sWl39tHB9Ao7D7U7u-O4iTUcUtqssXrpYqIulEbKqIJqe1x-fEJ4fzdjOP8KMxtbzdTMyIRbvQHKaatMe6Mnuc8ClODi4N05GqQbHT-kyaTsXNyl6GeztOSE-nvZ2_AZBni_Y1IxOFpI9h7tCG3GgTNTSLb8TcVr-OQ_FmgttFk8PNxG_fZaidK5Mz5UNsPGUbtYY_0ikel8ke0OQZvs6jhjt3XdHmeciz9YEmqz4Of4BCAVAkK8fkuhSmfRGuxrgp6mX485hn-T232NbDf0w3Nky5epxAfU7nlIRdbS-2-6LotpePWAzpmLycr7mT8Vzhco-vfWp9_QVn5rvL.Zzv8hA.xQ4IneV0efY7gL60sAvEnv9J32I
+
+
+2024-11-18 23:48:36,755 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,755 - INFO - Request Method: GET
+2024-11-18 23:48:36,755 - INFO - Request URL: http://localhost/buscarContacto?nombre=12345
+2024-11-18 23:48:36,755 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNjk1vozAURf8L66oy5sO4u5nQtEa1I1IIMZvIGBtMQhIFMhBG89_H7Wxm-Y7uO_f-dg76pobWeRlvd_XkHEztvDgRRj6MNIAyElWAoJAAYK1gHfoIglpEoRe4IQx1GAmolcT4K61RqKUKtOshUeMK-7VXIVxBHNYYgQAjbUUoqIVGXigVxMiLImuPFLDq2kKllEACaccOuQ_q9m-NFwJoiZBSDcNhvBzV2VL1SNrqTZqNSUi-EJcZMpDzNpArEpLjdb9bJfjZhnrZ7xZhYdmvBwnzgfSntrY3zeRCs6PP4nxmZjLivL2S7mJol7qbuHFpRka2NC7_BIAX6_6jIAuDZKSQe6wjD9YlHSvog9jf-v00lZ-2uF93HO4W-fgaw1xubM_CJ2ozVZ_01j-zhc6brAEse4Ufq6ST3jc3rHudeLE9siwdafwDlAaAMks92-szmI9lnM60K9tN_PPEC_7dW-7b6T-nT61Tp88LaK_5ipH40rrrfVOWl_3tF1VTPmdv1zv3CskNrhp8H3Pnz19H4aY6.Zzv8hA.pAHh440VRTX2Wz6IRyLy1k9NNgk
+
+
+2024-11-18 23:48:36,756 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:36,901 - INFO - Request Method: POST
+2024-11-18 23:48:36,901 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:36,901 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:36,901 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:36,901 - INFO - Iniciando sesión.
+2024-11-18 23:48:36,908 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:37,022 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:37,023 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:37,023 - INFO - Request Method: GET
+2024-11-18 23:48:37,024 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:37,024 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj11zojAUhv-Kw3XtYAKEeLfrV8OYOFa0hd2OAyGRgGDXYPno9L9v7N7sVeY8c_K87_m0jvKc6Fxoa_rr0xo15rH0jXOhtfVgkVpxdRllYqSFVr9vti1hPRKdai76Yr19vT2Y_1ehc2vaXG_CTCqzppaPkQN8aQPuJ6mLQMJtG0sBMs9BwM4S34PuxAOe9PwESMExvm9L5EkuXDmBKMlwip0MpginAHsZRraLkTQi5GaJRNDjAmAEfd_YfWEbdWagECJBCZKm-fGmxfVfG-jZ0JDk-6hjcylFbajogzxdcbVRAdkPZMIU0aR-dvmMeKR8fz3MAvxolipeHYbEwLhaag72mlTnPDMzDflAw9Jh833H-lYl9fM7KS4qqmjLQFxSsG02q0Uf7Ww7XpF-_RJUUVjeGaAhhazIyqhaDES1Kns6t_HOBFfLIgKHgff3MmwSKZMzRC01_rQKKuPv2EC7TXiyWbiA61lQcPjNVTSc-ig89WxOGlpse6buubFavywLWvCGgcXA5os2Ngl0OHX33Pg1b_9zOtQ45fYxvjYIB9sft_pa_pnrn-t87LIeHsfVE9p1u3E-5JtCXz_U2bG-_gJVmL0r.Zzv8hQ.Xk1wyaKrx-txbsB2Ttmuv-w0j_I
+
+
+2024-11-18 23:48:37,031 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:37,032 - INFO - Request Method: POST
+2024-11-18 23:48:37,032 - INFO - Request URL: http://localhost/guardar_contacto
+2024-11-18 23:48:37,032 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 1126
+Cookie: session=.eJxNjktzmzAURv8L6zqDJUAou9avwFjyOMZOYOMRehiB5aSAi1Gm_72i3XR5z9w55_vyzqqVXeU99-1dfvPOWnjPXoxRAGLlAx6zMkSAcd_HSgIRBQj4gsURDOcRiFQUM6Akx3j6VihSXIZqDhETuMSBgCXCJcCRwMgPMVJOhELBFIIRlwAjGMfOHkvfqYWDUkqGGFKeG3LvZPtvDYx86AjjXHbduf9o5M1ROaZVueF6p9PkaJM51UmX3F5DvkiipPl8Py1S_OSeDDcnyxwszLrj4Ngl5loJd5OMW5I1AV0eH3QcNLu9fib1h84NGSgoGgL2_W6zGvOD7xebZNy-pSbPmokBkhFIa9HkZmUTPWjxch2KgwubdZ2Dk-XjNIbOc-06Nh-I85cmNc7_oJY8dtnFp9kKbhdpzeFfrnN7GfPsMtJl0pN6P1I9dQu9fVvXpOY9BStLl6uhcAViL4-pW7xXw3_OgDin2j8VbY9wuv9-v7XNz2X3Y1vNQjrC88y8oMPjMKtstau79pe-Bt7vPzWTp5o.Zzv8hQ.wvmjtcniY-HCYHixWNi1mCUe-m8
+
+
+2024-11-18 23:48:37,032 - INFO - Request Body: b'nombre=Jorge&apellido=Diaz&email=jorge.diaz@example.com&telefono=987654321&fechaNacimiento=1980-01-01&ubicacion=La+Plata&tags=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+2024-11-18 23:48:37,039 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:37,186 - INFO - Request Method: POST
+2024-11-18 23:48:37,186 - INFO - Request URL: http://localhost/login
+2024-11-18 23:48:37,187 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 48
+
+
+2024-11-18 23:48:37,187 - INFO - Request Body: b'email=test@example.com&password=correct_password'
+2024-11-18 23:48:37,187 - INFO - Iniciando sesión.
+2024-11-18 23:48:37,194 - INFO - Intento de login con email: test@example.com
+2024-11-18 23:48:37,308 - INFO - Usuario test@example.com autenticado con éxito.
+2024-11-18 23:48:37,308 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:37,309 - INFO - Request Method: GET
+2024-11-18 23:48:37,309 - INFO - Request URL: http://localhost/buscarContacto
+2024-11-18 23:48:37,309 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Cookie: session=.eJxNj9tuozAURX8l4rmqjLkY-tbJrWYKtA1JamaqCHwJhkCimAzBVf99nM7LPFln63itfT6tnTgUquLKevj1aU1681jqQilXyrqzcCepPE4Ynyiu5O8LAMLpJvwq-6M6Wh9fH3fm_5mrynrozxduJsmsBysIkQsDASANitJDsKAAhIJD5rsIAlYEvuPZPvSFHxRQcBqGt22BfEG5J2wHFSwsQ5c5JQpLGPosRMALkTAg5LFCIMenHIbICQJDDzgwaGZCznmBCiRM891F8fO_No4PXJMU30ft-mPDO5PyMarKJZWpjPBaYzuRWOHuzaNT7OPm9L6ZRuG9WWppu9GFCfN2oShcK9weKmbmOKM6zho3ma2vyTjIons74foo4xbrdJu36TbuicaAjAAQTd3nrGqIfuzjGRnyGo9xO9dkiz0sB8meDkO-MuJ2URO40XS8lUlsIo1HkyGZDrJso9bwr4mOr2m2B0k2d56nUU2d79x4CYhn2M63pE9gXpOV8dZ7bbymy7xPl3gkOq-SZdSmsx_NzZu_V8N_TDc2TPF6__J6GbuerdgpsutHxe0X9nP4k53s5QrZC_QEm3G-8vZX6c2tr7-ObLxq.Zzv8hQ.1F3zyZLk3GOTByDn2XY08FQ-Q9o
+
+
+2024-11-18 23:48:37,317 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos
+2024-11-18 23:48:37,318 - INFO - Request Method: POST
+2024-11-18 23:48:37,318 - INFO - Request URL: http://localhost/guardar_contacto
+2024-11-18 23:48:37,318 - INFO - Request Headers: User-Agent: Werkzeug/3.0.4
+Host: localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 632
+Cookie: session=.eJxNjktzmzAURv8L605GiIdQdqlfEQ2QBGxHbDxCDyOIHI_BxajT_1653XR5z9w55_vlHdRFDq33OF6u8pt30MJ79BKMQpgoAHnCmghBxgHASkIRhwgCwZI4iPwYxipOGFSSY3z_VihWXEbKDxATuMGhCBqEG4hjgRGIMFJOhCLBFApiLiFGQZI4eyKBUwsHpZQMMaQ8N-Q6yMu_NUEMQkcY53IYDuNXL0-Oyjltmw3XhU7J1hI_12Qgp_eIL0hM-vPHbpHiB_dkuNlZ5mBt1gOH24GYz1a4O6u4zao-zJfbWz5Pmp3ez6T70pkhttjXpthnI7UE0BkAann4UrU9tU9jtqRT3ZE5MytL9yQietLi-XOqSxc2647CneXzfUzuU-06lk75YtKNSY3z33Kb3YrqCPJqFbws0o4Hf7nrUpAtiV_v6ZjDuqOl63ZH67puy2osNmSmtm7zTWqK5ff-3q0_2uk_Z5g5p3p7eH27zqdRlOKc-t3TIP1X8WP6WZ39TYn8NXqG_bwqo-NNRyvv9x9uZ6bZ.Zzv8hQ.GXX39HxZ8EFkI0-mmzokiFlrN1Q
+
+
+2024-11-18 23:48:37,318 - INFO - Request Body: b'nombre=Carlos&apellido=P%C3%A9rez&email=carlos.perez@example.com&telefono=987654321&fechaNacimiento=1990-07-15&ubicacion=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&tags=amigo'
+2024-11-18 23:48:37,325 - INFO - Consulta: {request.method} {request.url} Tiempo de respuesta: {duration.total_seconds()} segundos

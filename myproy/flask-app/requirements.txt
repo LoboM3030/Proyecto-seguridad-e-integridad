@@ -1,0 +1,5 @@
+flask
+mysql-connector-python
+flask-login
+flask
+flask-jwt-extended
